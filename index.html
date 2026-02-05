@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>בדיקת התאמה אישית בחינם | Louna Laser</title>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+    <style type="text/css">
+        /* RESET */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        /* FIX FOR RAV MESSER - HIDE BLACK ELLIPSIS */
+        *::before, *::after {
+            content: none !important;
+        }
+        .headline-free::after,
+        .feature-box::before,
+        .benefit-card::before,
+        .about-content::before {
+            content: '' !important;
+        }
+        
+        html { font-size: 16px; scroll-behavior: smooth; }
+        
+        body {
+            font-family: 'Assistant', Arial, sans-serif !important;
+            font-size: 16px !important;
+            line-height: 1.7 !important;
+            color: #1a1a1a !important;
+            background-color: #F6F1EB !important;
+            direction: rtl !important;
+            text-align: center !important;
+            overflow-x: hidden;
+        }
+
+        img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+        a { text-decoration: none; color: inherit; }
+
+        /* ANIMATIONS */
+        @keyframes goldShimmer {
+            0%, 100% { background-position: 0% center; }
+            50% { background-position: 200% center; }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes headlinePop {
+            0%, 100% { transform: scale(1); }
+            10% { transform: scale(1.02); }
+            20% { transform: scale(1); }
+        }
+
+        @keyframes btnGlow {
+            0%, 100% {
+                box-shadow: 
+                    0 4px 15px rgba(200, 182, 166, 0.4),
+                    0 0 20px rgba(212, 175, 55, 0.2);
+            }
+            50% {
+                box-shadow: 
+                    0 6px 25px rgba(200, 182, 166, 0.5),
+                    0 0 35px rgba(212, 175, 55, 0.4);
+            }
+        }
+
+        @keyframes btnGradient {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        @keyframes drawLine {
+            0% { width: 0; }
+            100% { width: 100%; }
+        }
+
+        @keyframes shimmerLine {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.3); }
+            50% { box-shadow: 0 0 35px rgba(212, 175, 55, 0.5); }
+        }
+
+        /* CONTAINER */
+        .container {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* TYPOGRAPHY */
+        h1, h2, h3, p, span, div {
+            font-family: 'Assistant', Arial, sans-serif !important;
+            text-align: center !important;
+        }
+
+        /* MAIN HEADLINE */
+        .headline-wrapper {
+            margin-bottom: 20px;
+        }
+
+        .main-headline {
+            font-size: 28px !important;
+            font-weight: 700 !important;
+            line-height: 1.2 !important;
+            background: linear-gradient(135deg, #D4AF37 0%, #F4E4BA 25%, #D4AF37 50%, #B8860B 75%, #D4AF37 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: goldShimmer 4s ease-in-out infinite, headlinePop 5s ease-in-out infinite;
+            display: inline;
+        }
+
+        .headline-free {
+            position: relative;
+            display: inline-block;
+            font-size: 28px !important;
+            font-weight: 700 !important;
+            background: linear-gradient(135deg, #D4AF37 0%, #F4E4BA 25%, #D4AF37 50%, #B8860B 75%, #D4AF37 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: goldShimmer 4s ease-in-out infinite;
+        }
+
+        .headline-free::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            right: 0;
+            width: 100%;
+            height: 8px;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12'%3E%3Cpath d='M2 8 Q 15 2, 30 7 T 60 6 T 98 8' stroke='%23D4AF37' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+        }
+
+        .headline-sub {
+            display: block;
+            font-size: 24px !important;
+            font-weight: 700 !important;
+            margin-top: 8px;
+            background: linear-gradient(135deg, #D4AF37 0%, #F4E4BA 25%, #D4AF37 50%, #B8860B 75%, #D4AF37 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: goldShimmer 4s ease-in-out infinite;
+        }
+
+        h2 {
+            font-size: 22px !important;
+            font-weight: 700 !important;
+            line-height: 1.4 !important;
+            color: #1a1a1a !important;
+            margin-bottom: 15px !important;
+        }
+
+        p {
+            font-size: 16px !important;
+            line-height: 1.7 !important;
+            color: #1a1a1a !important;
+            margin-bottom: 12px !important;
+        }
+
+        /* SECTIONS */
+        .section {
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .section-white { background-color: #FFFFFF; }
+        .section-beige { background-color: #F6F1EB; }
+        .section-cta { background: linear-gradient(135deg, #EFE6DD 0%, #E8DED4 100%); }
+
+        /* DIVIDER */
+        .divider {
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(135deg, #D4AF37, #F4E4BA, #D4AF37);
+            margin: 0 auto 20px auto;
+            border-radius: 2px;
+        }
+
+        /* HERO SUBTITLE */
+        .hero-subtitle {
+            font-size: 16px !important;
+            font-weight: 600 !important;
+            color: #000000 !important;
+            margin-bottom: 15px !important;
+            line-height: 1.7 !important;
+        }
+
+        /* IMAGES */
+        .hero-img {
+            width: 300px;
+            max-width: 95%;
+            border-radius: 15px;
+            margin: 20px auto;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .section-img {
+            width: 280px;
+            max-width: 90%;
+            border-radius: 15px;
+            margin: 15px auto;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.1);
+        }
+
+        .about-img {
+            width: 220px;
+            max-width: 70%;
+            border-radius: 15px;
+            margin: 25px auto 0 auto;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            animation: float 5s ease-in-out infinite;
+        }
+
+        /* WOW FEATURE BOX */
+        .feature-box {
+            background: linear-gradient(135deg, #FFFFFF 0%, #FDFCFB 100%);
+            border-radius: 20px;
+            padding: 25px 20px;
+            margin: 20px auto;
+            max-width: 450px;
+            box-shadow: 
+                0 10px 40px rgba(0,0,0,0.08),
+                inset 0 1px 0 rgba(255,255,255,0.9);
+            border: 2px solid rgba(212, 175, 55, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.1), transparent);
+            animation: shimmerLine 3s ease-in-out infinite;
+        }
+
+        .feature-box p {
+            position: relative;
+            z-index: 1;
+        }
+
+        .feature-box-title {
+            font-size: 20px !important;
+            font-weight: 700 !important;
+            color: #D4AF37 !important;
+            margin-bottom: 10px !important;
+        }
+
+        /* WOW BENEFIT CARDS */
+        .benefits-container {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            max-width: 450px;
+            margin: 20px auto;
+        }
+
+        .benefit-card {
+            background: linear-gradient(135deg, #FFFFFF 0%, #FEFEFE 100%);
+            border-radius: 16px;
+            padding: 18px 20px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            box-shadow: 
+                0 8px 30px rgba(0,0,0,0.06),
+                0 0 0 1px rgba(212, 175, 55, 0.1);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.6s ease-out backwards;
+            text-align: right !important;
+        }
+
+        .benefit-card:nth-child(1) { animation-delay: 0.1s; }
+        .benefit-card:nth-child(2) { animation-delay: 0.2s; }
+        .benefit-card:nth-child(3) { animation-delay: 0.3s; }
+        .benefit-card:nth-child(4) { animation-delay: 0.4s; }
+        .benefit-card:nth-child(5) { animation-delay: 0.5s; }
+
+        .benefit-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 
+                0 12px 40px rgba(0,0,0,0.1),
+                0 0 0 1px rgba(212, 175, 55, 0.3),
+                0 0 20px rgba(212, 175, 55, 0.15);
+        }
+
+        .benefit-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, #D4AF37, #F4E4BA, #D4AF37);
+            background-size: 100% 200%;
+            animation: goldShimmer 3s ease-in-out infinite;
+        }
+
+        .benefit-icon {
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, #E8F5E9, #C8E6C9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1B5E20;
+            font-weight: 700;
+            font-size: 16px;
+            flex-shrink: 0;
+        }
+
+        .benefit-text {
+            font-size: 15px !important;
+            line-height: 1.6 !important;
+            text-align: right !important;
+            color: #1a1a1a !important;
+        }
+
+        /* PAIN CARDS */
+        .pain-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+            max-width: 400px;
+            margin: 15px auto;
+        }
+
+        .pain-card {
+            background: #FFFFFF;
+            border-radius: 12px;
+            padding: 14px 18px;
+            font-size: 15px !important;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.5s ease-out backwards;
+        }
+
+        .pain-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        }
+
+        /* FOR YOU CARDS */
+        .for-you-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+            max-width: 420px;
+            margin: 20px auto;
+        }
+
+        .for-you-card {
+            background: linear-gradient(135deg, #FFFFFF 0%, #FEFEFE 100%);
+            border-radius: 14px;
+            padding: 16px 20px;
+            box-shadow: 
+                0 6px 25px rgba(0,0,0,0.05),
+                0 0 0 1px rgba(212, 175, 55, 0.1);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.5s ease-out backwards;
+        }
+
+        .for-you-card:nth-child(1) { animation-delay: 0.1s; }
+        .for-you-card:nth-child(2) { animation-delay: 0.2s; }
+        .for-you-card:nth-child(3) { animation-delay: 0.3s; }
+        .for-you-card:nth-child(4) { animation-delay: 0.4s; }
+
+        .for-you-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 
+                0 10px 35px rgba(0,0,0,0.08),
+                0 0 0 1px rgba(212, 175, 55, 0.25);
+        }
+
+        .for-you-icon {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.15), rgba(212, 175, 55, 0.25));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #D4AF37;
+            font-size: 16px;
+            flex-shrink: 0;
+            animation: bounce 2s ease-in-out infinite;
+        }
+
+        .for-you-card:nth-child(2) .for-you-icon { animation-delay: 0.3s; }
+        .for-you-card:nth-child(3) .for-you-icon { animation-delay: 0.6s; }
+        .for-you-card:nth-child(4) .for-you-icon { animation-delay: 0.9s; }
+
+        .for-you-text {
+            font-size: 15px !important;
+            line-height: 1.6 !important;
+            text-align: right !important;
+            color: #1a1a1a !important;
+        }
+
+        /* RESULT CARDS */
+        .results-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 380px;
+            margin: 15px auto;
+        }
+
+        .result-card {
+            background: linear-gradient(135deg, #FFFFFF 0%, #FEFEFE 100%);
+            border-radius: 14px;
+            padding: 16px 20px;
+            box-shadow: 0 6px 25px rgba(0,0,0,0.05);
+            border-right: 3px solid #D4AF37;
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.5s ease-out backwards;
+        }
+
+        .result-card:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        /* ABOUT SECTION */
+        .about-content {
+            background: linear-gradient(135deg, #FFFFFF 0%, #FDFCFB 100%);
+            border-radius: 20px;
+            padding: 30px 25px;
+            margin: 0 auto;
+            max-width: 500px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.08);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #D4AF37, #F4E4BA, #D4AF37);
+            background-size: 200% auto;
+            animation: goldShimmer 3s ease-in-out infinite;
+        }
+
+        .about-greeting {
+            font-size: 22px !important;
+            font-weight: 600 !important;
+            margin-bottom: 8px !important;
+        }
+
+        .about-role {
+            font-size: 15px !important;
+            color: #D4AF37 !important;
+            font-weight: 600 !important;
+            padding-bottom: 15px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .about-text p {
+            font-size: 15px !important;
+            margin-bottom: 10px !important;
+        }
+
+        /* CTA BUTTON */
+        .btn-cta {
+            display: inline-block;
+            padding: 16px 40px;
+            font-family: 'Assistant', Arial, sans-serif !important;
+            font-size: 18px !important;
+            font-weight: 700 !important;
+            color: #1a1a1a !important;
+            background: linear-gradient(135deg, #C8B6A6 0%, #D8CFC4 50%, #C8B6A6 100%);
+            background-size: 200% 200%;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            margin: 20px auto;
+            box-shadow: 
+                0 4px 15px rgba(200, 182, 166, 0.4),
+                0 0 25px rgba(212, 175, 55, 0.3);
+            animation: btnGlow 2s ease-in-out infinite, btnGradient 3s ease infinite;
+            transition: all 0.3s ease;
+        }
+
+        .btn-cta:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 
+                0 8px 30px rgba(200, 182, 166, 0.5),
+                0 0 40px rgba(212, 175, 55, 0.4);
+        }
+
+        /* HIGHLIGHTS */
+        .highlight-green {
+            color: #1B5E20 !important;
+            font-weight: 700 !important;
+            font-size: 1.1em !important;
+        }
+
+        .highlight-yellow {
+            background: linear-gradient(180deg, transparent 55%, rgba(255, 230, 130, 0.5) 55%);
+            padding: 0 3px;
+        }
+
+        .underline-red {
+            border-bottom: 2px solid #C9735B;
+            padding-bottom: 1px;
+        }
+
+        /* FORM CONTAINER */
+        .form-container {
+            background: linear-gradient(135deg, #FFFFFF 0%, #FEFEFE 100%);
+            border-radius: 20px;
+            padding: 30px 25px;
+            margin: 20px auto;
+            max-width: 420px;
+            box-shadow: 
+                0 15px 50px rgba(0,0,0,0.1),
+                0 0 0 1px rgba(212, 175, 55, 0.15);
+            animation: glow 3s ease-in-out infinite;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: #F6F1EB;
+            padding: 20px 0;
+            border-top: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .footer p {
+            font-size: 14px !important;
+            color: #6F6F6F !important;
+        }
+
+        /* CUSTOM FORM STYLES */
+        .custom-form {
+            text-align: right;
+        }
+        
+        .form-group {
+            margin-bottom: 18px;
+        }
+        
+        .form-group label {
+            display: block;
+            font-size: 15px !important;
+            font-weight: 600 !important;
+            color: #1a1a1a !important;
+            margin-bottom: 8px;
+            text-align: right !important;
+        }
+        
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 14px 16px;
+            font-family: 'Assistant', Arial, sans-serif !important;
+            font-size: 16px !important;
+            color: #1a1a1a;
+            background-color: #FAFAFA;
+            border: 2px solid #E8E0D8;
+            border-radius: 12px;
+            outline: none;
+            transition: all 0.3s ease;
+            text-align: right;
+            direction: rtl;
+        }
+        
+        .form-group input::placeholder {
+            color: #999;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus {
+            border-color: #D4AF37;
+            background-color: #FFFFFF;
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+        }
+        
+        .form-group input.error,
+        .form-group select.error {
+            border-color: #E57373;
+            background-color: #FFF8F8;
+        }
+        
+        .form-group select {
+            cursor: pointer;
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23D4AF37' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: 16px center;
+            padding-left: 40px;
+        }
+        
+        .error-message {
+            display: block;
+            font-size: 13px !important;
+            color: #E57373 !important;
+            margin-top: 6px;
+            text-align: right !important;
+            min-height: 18px;
+        }
+        
+        .btn-submit {
+            width: 100%;
+            padding: 16px 24px;
+            font-family: 'Assistant', Arial, sans-serif !important;
+            font-size: 18px !important;
+            font-weight: 700 !important;
+            color: #1a1a1a !important;
+            background: linear-gradient(135deg, #D4AF37 0%, #F4E4BA 50%, #D4AF37 100%);
+            background-size: 200% 200%;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 10px;
+            box-shadow: 
+                0 4px 15px rgba(212, 175, 55, 0.3),
+                0 0 20px rgba(212, 175, 55, 0.2);
+            animation: btnGradient 3s ease infinite;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 
+                0 6px 20px rgba(212, 175, 55, 0.4),
+                0 0 30px rgba(212, 175, 55, 0.3);
+        }
+        
+        .btn-submit:active {
+            transform: translateY(0);
+        }
+        
+        .btn-submit:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        .form-success {
+            display: none;
+            text-align: center;
+            padding: 25px;
+            margin-top: 20px;
+            background: linear-gradient(135deg, #E8F5E9, #C8E6C9);
+            border-radius: 12px;
+            animation: fadeInUp 0.5s ease-out;
+        }
+        
+        .form-success.show {
+            display: block;
+        }
+        
+        .success-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background: #1B5E20;
+            color: white;
+            font-size: 24px;
+            border-radius: 50%;
+            margin-bottom: 12px;
+        }
+        
+        .form-success p {
+            font-size: 18px !important;
+            font-weight: 600 !important;
+            color: #1B5E20 !important;
+            margin: 0 !important;
+        }
+
+        /* GOLD LINE */
+        .gold-line {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.4), transparent);
+        }
+
+        /* RESPONSIVE */
+        @media screen and (min-width: 480px) {
+            .pain-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .for-you-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media screen and (min-width: 768px) {
+            .main-headline { font-size: 40px !important; }
+            .headline-free { font-size: 40px !important; }
+            .headline-sub { font-size: 34px !important; }
+            h2 { font-size: 28px !important; }
+            p { font-size: 17px !important; }
+            
+            .hero-img { width: 380px; }
+            .section-img { width: 340px; }
+            .about-img { width: 260px; }
+            
+            .section { padding: 50px 0; }
+            
+            .benefit-card { padding: 20px 25px; }
+            .benefit-text { font-size: 16px !important; }
+            
+            .for-you-card { padding: 18px 22px; }
+            .for-you-text { font-size: 16px !important; }
+            
+            .about-content { padding: 35px 30px; }
+        }
+
+        @media screen and (min-width: 1024px) {
+            .main-headline { font-size: 48px !important; }
+            .headline-free { font-size: 48px !important; }
+            .headline-sub { font-size: 40px !important; }
+            h2 { font-size: 32px !important; }
+            
+            .hero-img { width: 420px; }
+            .section-img { width: 380px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <div class="section section-beige">
+        <div class="container">
+            <p class="hero-subtitle">נמאס לך להתגלח שוב ושוב?<br>בואי לבדוק מה <strong>באמת</strong> מתאים לך</p>
+            
+            <div class="headline-wrapper">
+                <span class="main-headline">בדיקת התאמה אישית </span><span class="headline-free">בחינם</span>
+                <span class="headline-sub">להסרת שיער בלייזר</span>
+            </div>
+            
+            <img src="https://i.imghippo.com/files/cyze7923oL.png" alt="Louna Laser" class="hero-img">
+            
+            <div class="feature-box">
+                <p class="feature-box-title">✨ שיחה אחת של 10 דקות ✨</p>
+                <p>מה מתאים לגוף שלך<br>כמה טיפולים תצטרכי<br>ואיך זה <span class="underline-red">באמת</span> מרגיש</p>
+                <p style="margin-top: 12px; font-size: 14px !important; color: #666 !important;">בלי הבטחות שווא • בלי מחויבות • בלי "מבצע מיוחד רק להיום"</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="gold-line"></div>
+
+    <!-- PAIN POINTS -->
+    <div class="section section-beige">
+        <div class="container">
+            <h2>אם את כאן<br>כנראה שגם את מכירה את זה</h2>
+            <div class="divider"></div>
+            
+            <p style="margin-bottom: 15px;">את קמה בבוקר, רואה גירוי על העור<br>שומעת מחברות על לייזר, אבל...</p>
+            
+            <div class="pain-grid">
+                <div class="pain-card">"כמה טיפולים זה לוקח?"</div>
+                <div class="pain-card">"מפחדת שיכאב..."</div>
+                <div class="pain-card">"לא רוצה להתחייב<br>בלי להבין מה מתאים"</div>
+                <div class="pain-card">"לא בא לי ליפול<br>על מקום <strong>חאפרי</strong>"</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="gold-line"></div>
+
+    <!-- INVITATION -->
+    <div class="section section-white">
+        <div class="container">
+            <p>רגע לפני שאת מתחייבת לסדרה שלמה<br>בואי לדבר עם מישהי ש<span class="highlight-yellow">מקשיבה באמת</span></p>
+            
+            <h2>נועה לוי<br>בעלת קליניקת Louna Laser</h2>
+            <div class="divider"></div>
+            
+            <p>מזמינה אותך לשיחת התאמה <span class="highlight-green">חינמית</span><br>כדי שתדעי למה לצפות, איך זה עובד<br>והאם זה מתאים לגוף שלך</p>
+            
+            <img src="https://i.imghippo.com/files/AGNe4841Jrg.png" alt="Louna Laser" class="section-img">
+        </div>
+    </div>
+
+    <div class="gold-line"></div>
+
+    <!-- BENEFITS -->
+    <div class="section section-beige">
+        <div class="container">
+            <h2>מה תקבלי בשיחה?</h2>
+            <div class="divider"></div>
+            
+            <div class="benefits-container">
+                <div class="benefit-card">
+                    <div class="benefit-icon">✓</div>
+                    <span class="benefit-text">בדיקת התאמה אישית<br>לפי סוג עור ושיער</span>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">✓</div>
+                    <span class="benefit-text">הסבר ברור<br>איך התהליך באמת נראה</span>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">✓</div>
+                    <span class="benefit-text">הערכה <strong>כנה</strong> ולא שיווקית<br>של כמות טיפולים</span>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">✓</div>
+                    <span class="benefit-text">תשובות על כאב, בטיחות<br>תוצאות ומחירים</span>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">✓</div>
+                    <span class="benefit-text">שיחה עם נועה <span class="underline-red">באופן אישי</span><br>לא בוט, לא מתאמת מכירות</span>
+                </div>
+            </div>
+            
+            <a href="#form-section" class="btn-cta">תחזרי אליי לשיחת התאמה 📞</a>
+        </div>
+    </div>
+
+    <div class="gold-line"></div>
+
+    <!-- FOR YOU -->
+    <div class="section section-white">
+        <div class="container">
+            <h2>השיחה הזו בשבילך אם:</h2>
+            <div class="divider"></div>
+            
+            <div class="for-you-grid">
+                <div class="for-you-card">
+                    <div class="for-you-icon">✦</div>
+                    <span class="for-you-text">מתלבטת אם לייזר בשבילך<br>ורוצה להבין לעומק</span>
+                </div>
+                <div class="for-you-card">
+                    <div class="for-you-icon">✦</div>
+                    <span class="for-you-text">רוצה לדעת שאת<br>ב<strong>ידיים טובות</strong></span>
+                </div>
+                <div class="for-you-card">
+                    <div class="for-you-icon">✦</div>
+                    <span class="for-you-text">מרגישה שלא מספרים לך<br>את כל האמת</span>
+                </div>
+                <div class="for-you-card">
+                    <div class="for-you-icon">✦</div>
+                    <span class="for-you-text">רוצה להרגיש נוח בגוף<br>בלי התעסקות אינסופית</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="gold-line"></div>
+
+    <!-- RESULTS -->
+    <div class="section section-beige">
+        <div class="container">
+            <h2>מה יקרה אחרי השיחה?</h2>
+            <div class="divider"></div>
+            
+            <div class="results-container">
+                <div class="result-card">
+                    <p style="margin: 0 !important;">תדעי אם זה מתאים לך או לא</p>
+                </div>
+                <div class="result-card">
+                    <p style="margin: 0 !important;">תרגישי <strong>בשליטה</strong> בלי לחץ להתחייב</p>
+                </div>
+                <div class="result-card">
+                    <p style="margin: 0 !important;">תדעי שיש מישהי שמקשיבה ומלווה אותך</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="gold-line"></div>
+
+    <!-- ABOUT -->
+    <div class="section section-white">
+        <div class="container">
+            <h2>קצת עליי<br>אם עוד לא הכרנו</h2>
+            <div class="divider"></div>
+            
+            <div class="about-content">
+                <p class="about-greeting">היי, אני נועה לוי 👋</p>
+                <p class="about-role">בעלת קליניקת Louna Laser<br>קליניקת בוטיק באזור המרכז להסרת שיער בלייזר</p>
+                
+                <div class="about-text">
+                    <p>שנים התעסקתי עם שיער בדיוק כמו כולן<br>גילוח, שעווה, פצעונים<br>והכי גרוע? להרגיש לא נוח בעור שלי</p>
+                    
+                    <p>כשהתחלתי לבדוק לייזר הרגשתי בלבול<br>הבטחות מוגזמות, אפס שקיפות<br>שיווק <span class="highlight-yellow">אגרסיבי</span></p>
+                    
+                    <p>ולכן הקמתי את Louna Laser<br>מקום <strong>בגישה אחרת</strong></p>
+                    
+                    <p>מקום שמדבר בשפה רגועה, בגובה העיניים<br>שבאמת בודק מה מתאים לך<br>ולא דוחף סדרות שלמות לפני שבכלל התחלת</p>
+                </div>
+                
+                <img src="https://i.imghippo.com/files/veAT2803X.png" alt="נועה לוי" class="about-img">
+            </div>
+        </div>
+    </div>
+
+    <div class="gold-line"></div>
+
+    <!-- CTA FORM -->
+    <div class="section section-cta" id="form-section">
+        <div class="container">
+            <h2>רוצה לבדוק אם זה מתאים לך?</h2>
+            <div class="divider"></div>
+            
+            <p>השאירי שם וטלפון ואחזור אלייך<br><span class="highlight-green">ללא עלות</span> וללא התחייבות</p>
+            
+            <div class="form-container">
+                <form id="contact-form" class="custom-form">
+                    <div class="form-group">
+                        <label for="name">שם מלא *</label>
+                        <input type="text" id="name" name="name" placeholder="הכניסי את שמך המלא" required>
+                        <span class="error-message" id="name-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">טלפון *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="050-0000000" required>
+                        <span class="error-message" id="phone-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">אימייל *</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="area">איזה אזור מעניין אותך? *</label>
+                        <select id="area" name="area" required>
+                            <option value="" disabled selected>בחרי אזור</option>
+                            <option value="legs">רגליים</option>
+                            <option value="underarms">בתי שחי</option>
+                            <option value="bikini">ביקיני</option>
+                            <option value="face">פנים</option>
+                            <option value="arms">ידיים</option>
+                            <option value="full">גוף מלא</option>
+                            <option value="other">אחר</option>
+                        </select>
+                        <span class="error-message" id="area-error"></span>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">שליחה ✨</button>
+                    
+                    <div class="form-success" id="form-success">
+                        <span class="success-icon">✓</span>
+                        <p>תודה רבה! נחזור אלייך בהקדם 💛</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div class="container">
+            <p>© Louna Laser | כל הזכויות שמורות</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('contact-form');
+            const nameInput = document.getElementById('name');
+            const phoneInput = document.getElementById('phone');
+            const emailInput = document.getElementById('email');
+            const areaSelect = document.getElementById('area');
+            const formSuccess = document.getElementById('form-success');
+            
+            // Validation functions
+            function validateName(value) {
+                return value.trim().length >= 2;
+            }
+            
+            function validatePhone(value) {
+                const phoneRegex = /^0[0-9]{1,2}[-]?[0-9]{7}$/;
+                const cleanPhone = value.replace(/\s/g, '');
+                return phoneRegex.test(cleanPhone);
+            }
+            
+            function validateEmail(value) {
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                return emailRegex.test(value);
+            }
+            
+            function showError(inputId, message) {
+                const input = document.getElementById(inputId);
+                const errorSpan = document.getElementById(inputId + '-error');
+                input.classList.add('error');
+                errorSpan.textContent = message;
+            }
+            
+            function clearError(inputId) {
+                const input = document.getElementById(inputId);
+                const errorSpan = document.getElementById(inputId + '-error');
+                input.classList.remove('error');
+                errorSpan.textContent = '';
+            }
+            
+            // Real-time validation
+            nameInput.addEventListener('blur', function() {
+                if (!validateName(this.value)) {
+                    showError('name', 'נא להזין שם מלא');
+                } else {
+                    clearError('name');
+                }
+            });
+            
+            phoneInput.addEventListener('blur', function() {
+                if (!validatePhone(this.value)) {
+                    showError('phone', 'נא להזין מספר טלפון תקין (לדוגמה: 050-1234567)');
+                } else {
+                    clearError('phone');
+                }
+            });
+            
+            emailInput.addEventListener('blur', function() {
+                if (!validateEmail(this.value)) {
+                    showError('email', 'נא להזין כתובת אימייל תקינה');
+                } else {
+                    clearError('email');
+                }
+            });
+            
+            areaSelect.addEventListener('change', function() {
+                if (this.value) {
+                    clearError('area');
+                }
+            });
+            
+            // Form submission
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                let isValid = true;
+                
+                // Validate all fields
+                if (!validateName(nameInput.value)) {
+                    showError('name', 'נא להזין שם מלא');
+                    isValid = false;
+                } else {
+                    clearError('name');
+                }
+                
+                if (!validatePhone(phoneInput.value)) {
+                    showError('phone', 'נא להזין מספר טלפון תקין (לדוגמה: 050-1234567)');
+                    isValid = false;
+                } else {
+                    clearError('phone');
+                }
+                
+                if (!validateEmail(emailInput.value)) {
+                    showError('email', 'נא להזין כתובת אימייל תקינה');
+                    isValid = false;
+                } else {
+                    clearError('email');
+                }
+                
+                if (!areaSelect.value) {
+                    showError('area', 'נא לבחור אזור');
+                    isValid = false;
+                } else {
+                    clearError('area');
+                }
+                
+                if (isValid) {
+                    // Disable submit button
+                    const submitBtn = form.querySelector('.btn-submit');
+                    submitBtn.disabled = true;
+                    submitBtn.textContent = 'שולח...';
+                    
+                    // Prepare form data
+                    const formData = {
+                        name: nameInput.value,
+                        phone: phoneInput.value,
+                        email: emailInput.value,
+                        area: areaSelect.options[areaSelect.selectedIndex].text,
+                        source: 'Louna Laser Landing Page',
+                        timestamp: new Date().toISOString()
+                    };
+                    
+                    // Send to Webhook
+                    fetch('https://hook.eu1.make.com/9houehtkletj29aan7qgyfa93w6iz89v', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify(formData)
+                    })
+                    .then(response => {
+                        // Hide form and show success message
+                        form.style.display = 'none';
+                        formSuccess.classList.add('show');
+                    })
+                    .catch(error => {
+                        console.error('Error:', error);
+                        // Still show success to user (webhook might have received it)
+                        form.style.display = 'none';
+                        formSuccess.classList.add('show');
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
